@@ -1,0 +1,512 @@
+Requirement already satisfied: pip in z:\collagrafy\.venv\lib\site-packages (22.3.1)
+Collecting pip
+  Using cached pip-26.3.1-py3-none-any.whl (2.0 MB)
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 22.3.1
+    Uninstalling pip-22.3.1:
+      Successfully uninstalled pip-22.3.1
+Successfully installed pip-26.3.1
+Collecting PySide6-Essentials>=6.7 (from -r requirements.txt (line 1))
+  Using cached pyside6_essentials-6.12.1-cp310-abi3-win_amd64.whl.metadata (3.9 kB)
+Collecting Pillow>=10.4 (from -r requirements.txt (line 2))
+  Using cached pillow-12.3.0-cp310-cp310-win_amd64.whl.metadata (9.3 kB)
+Collecting numpy>=1.26 (from -r requirements.txt (line 3))
+  Using cached numpy-2.2.6-cp310-cp310-win_amd64.whl.metadata (60 kB)
+Collecting opencv-python-headless<5,>=4.9 (from -r requirements.txt (line 4))
+  Using cached opencv_python_headless-4.14.0.94-cp37-abi3-win_amd64.whl.metadata (20 kB)
+Collecting pillow-heif>=0.18 (from -r requirements.txt (line 5))
+  Using cached pillow_heif-1.8.1-cp310-cp310-win_amd64.whl.metadata (9.9 kB)
+Collecting pyinstaller>=6.6 (from -r requirements.txt (line 6))
+  Using cached pyinstaller-6.22.3-py3-none-win_amd64.whl.metadata (8.5 kB)
+Collecting reportlab>=4.0 (from -r requirements.txt (line 7))
+  Using cached reportlab-5.1.3-py3-none-any.whl.metadata (1.7 kB)
+Collecting cryptography>=42 (from -r requirements.txt (line 8))
+  Using cached cryptography-51.0.1-cp39-abi3-win_amd64.whl.metadata (4.5 kB)
+Collecting shiboken6==6.12.1 (from PySide6-Essentials>=6.7->-r requirements.txt (line 1))
+  Using cached shiboken6-6.12.1-cp310-abi3-win_amd64.whl.metadata (2.6 kB)
+Collecting altgraph (from pyinstaller>=6.6->-r requirements.txt (line 6))
+  Using cached altgraph-0.17.5-py2.py3-none-any.whl.metadata (7.5 kB)
+Collecting packaging>=22.0 (from pyinstaller>=6.6->-r requirements.txt (line 6))
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pefile>=2022.5.30 (from pyinstaller>=6.6->-r requirements.txt (line 6))
+  Using cached pefile-2024.8.26-py3-none-any.whl.metadata (1.4 kB)
+Collecting pyinstaller-hooks-contrib>=2026.7 (from pyinstaller>=6.6->-r requirements.txt (line 6))
+  Using cached pyinstaller_hooks_contrib-2026.11-py3-none-any.whl.metadata (16 kB)
+Collecting pywin32-ctypes>=0.2.1 (from pyinstaller>=6.6->-r requirements.txt (line 6))
+  Using cached pywin32_ctypes-0.2.3-py3-none-any.whl.metadata (3.9 kB)
+Requirement already satisfied: setuptools>=42.0.0 in .\.venv\lib\site-packages (from pyinstaller>=6.6->-r requirements.txt (line 6)) (65.5.0)
+Collecting reportlab>=4.0 (from -r requirements.txt (line 7))
+  Using cached reportlab-5.1.2-py3-none-any.whl.metadata (1.7 kB)
+INFO: pip is looking at multiple versions of reportlab to determine which version is compatible with other requirements. This could take a while.
+  Using cached reportlab-5.1.1-py3-none-any.whl.metadata (1.7 kB)
+  Using cached reportlab-5.1.0-py3-none-any.whl.metadata (1.6 kB)
+Collecting charset-normalizer (from reportlab>=4.0->-r requirements.txt (line 7))
+  Using cached charset_normalizer-3.5.3-cp310-cp310-win_amd64.whl.metadata (44 kB)
+Collecting cffi>=2.0.0 (from cryptography>=42->-r requirements.txt (line 8))
+  Using cached cffi-2.1.1-cp310-cp310-win_amd64.whl.metadata (2.6 kB)
+Collecting typing-extensions>=4.13.2 (from cryptography>=42->-r requirements.txt (line 8))
+  Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting pycparser (from cffi>=2.0.0->cryptography>=42->-r requirements.txt (line 8))
+  Using cached pycparser-3.11-py3-none-any.whl.metadata (8.2 kB)
+Using cached opencv_python_headless-4.14.0.94-cp37-abi3-win_amd64.whl (41.0 MB)
+Using cached pyside6_essentials-6.12.1-cp310-abi3-win_amd64.whl (81.9 MB)
+Using cached shiboken6-6.12.1-cp310-abi3-win_amd64.whl (1.3 MB)
+Using cached pillow-12.3.0-cp310-cp310-win_amd64.whl (7.2 MB)
+Using cached numpy-2.2.6-cp310-cp310-win_amd64.whl (12.9 MB)
+Using cached pillow_heif-1.8.1-cp310-cp310-win_amd64.whl (6.6 MB)
+Using cached pyinstaller-6.22.3-py3-none-win_amd64.whl (1.5 MB)
+Using cached reportlab-5.1.0-py3-none-any.whl (2.0 MB)
+Using cached cryptography-51.0.1-cp39-abi3-win_amd64.whl (4.0 MB)
+Using cached cffi-2.1.1-cp310-cp310-win_amd64.whl (185 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pefile-2024.8.26-py3-none-any.whl (74 kB)
+Using cached pyinstaller_hooks_contrib-2026.11-py3-none-any.whl (469 kB)
+Using cached pywin32_ctypes-0.2.3-py3-none-any.whl (30 kB)
+Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Using cached altgraph-0.17.5-py2.py3-none-any.whl (21 kB)
+Using cached charset_normalizer-3.5.3-cp310-cp310-win_amd64.whl (213 kB)
+Using cached pycparser-3.11-py3-none-any.whl (51 kB)
+Installing collected packages: altgraph, typing-extensions, shiboken6, pywin32-ctypes, pycparser, Pillow, pefile, packaging, numpy, charset-normalizer, reportlab, PySide6-Essentials, pyinstaller-hooks-contrib, pillow-heif, opencv-python-headless, cffi, pyinstaller, cryptography
+
+Successfully installed Pillow-12.3.0 PySide6-Essentials-6.12.1 altgraph-0.17.5 cffi-2.1.1 charset-normalizer-3.5.3 cryptography-51.0.1 numpy-2.2.6 opencv-python-headless-4.14.0.94 packaging-26.4 pefile-2024.8.26 pillow-heif-1.8.1 pycparser-3.11 pyinstaller-6.22.3 pyinstaller-hooks-contrib-2026.11 pywin32-ctypes-0.2.3 reportlab-5.1.0 shiboken6-6.12.1 typing-extensions-4.16.0
+159 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.11
+159 INFO: Python: 3.10.10
+169 INFO: Platform: Windows-10-10.0.26200-SP0
+169 INFO: Python environment: Z:\Collagrafy\.venv
+173 INFO: Removing temporary files and cleaning cache in C:\Users\robby\AppData\Local\pyinstaller
+233 INFO: Module search paths (PYTHONPATH):
+['Z:\\Collagrafy\\.venv\\Scripts\\pyinstaller.exe',
+ 'C:\\Users\\robby\\AppData\\Local\\Programs\\Python\\Python310\\python310.zip',
+ 'C:\\Users\\robby\\AppData\\Local\\Programs\\Python\\Python310\\DLLs',
+ 'C:\\Users\\robby\\AppData\\Local\\Programs\\Python\\Python310\\lib',
+ 'C:\\Users\\robby\\AppData\\Local\\Programs\\Python\\Python310',
+ 'Z:\\Collagrafy\\.venv',
+ 'Z:\\Collagrafy\\.venv\\lib\\site-packages',
+ 'Z:\\Collagrafy']
+695 INFO: Appending 'datas' from .spec
+701 INFO: checking Analysis
+701 INFO: Building Analysis because Analysis-00.toc is non existent
+701 INFO: Looking for Python shared library...
+701 INFO: Using Python shared library: C:\Users\robby\AppData\Local\Programs\Python\Python310\python310.dll
+701 INFO: Running Analysis Analysis-00.toc
+701 INFO: Target bytecode optimization level: 0
+701 INFO: Initializing module dependency graph...
+705 INFO: Initializing module graph hook caches...
+725 INFO: Analyzing modules for base_library.zip ...
+1373 INFO: Processing standard module hook 'hook-encodings.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks'
+1790 INFO: Processing standard module hook 'hook-heapq.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks'
+1871 INFO: Processing standard module hook 'hook-math.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks'
+2031 INFO: Processing standard module hook 'hook-pickle.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks'
+3209 INFO: Caching module dependency graph...
+3237 INFO: Analyzing Z:\Collagrafy\run_collagrafy.py
+3298 INFO: Processing standard module hook 'hook-PySide6.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks'
+3522 INFO: Processing standard module hook 'hook-shiboken6.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks'
+3853 INFO: Processing standard module hook 'hook-PySide6.QtCore.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks'
+6073 INFO: Processing standard module hook 'hook-PySide6.QtGui.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks'
+15998 INFO: Processing standard module hook 'hook-PySide6.QtWidgets.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks'
+17914 INFO: Processing standard module hook 'hook-PIL.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks'
+17960 INFO: Processing standard module hook 'hook-PIL.Image.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks'
+18281 INFO: Processing standard module hook 'hook-numpy.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks'
+18497 INFO: Processing standard module hook 'hook-platform.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks'
+18579 INFO: Processing standard module hook 'hook-sysconfig.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks'
+18743 INFO: Processing standard module hook 'hook-webbrowser.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks'
+19153 INFO: Processing standard module hook 'hook-difflib.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks'
+19256 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks'
+19355 INFO: Processing standard module hook 'hook-xml.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks'
+19460 INFO: Processing standard module hook 'hook-_ctypes.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks'
+20088 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+20088 INFO: SetuptoolsInfo: initializing cached setuptools info...
+20985 INFO: Processing standard module hook 'hook-charset_normalizer.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+21266 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks'
+21370 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks'
+21585 INFO: Processing standard module hook 'hook-cryptography.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+22681 INFO: hook-cryptography: cryptography does not seem to be using dynamically linked OpenSSL.
+22764 INFO: Processing standard module hook 'hook-reportlab.lib.utils.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+22837 INFO: Processing standard module hook 'hook-reportlab.pdfbase._fontdata.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+24270 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks'
+24414 INFO: Processing standard module hook 'hook-cv2.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+25091 INFO: Processing module hooks (post-graph stage)...
+25332 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks'
+25431 INFO: Performing binary vs. data reclassification (176 entries)
+25475 INFO: Looking for ctypes DLLs
+25498 INFO: Analyzing run-time hooks ...
+25500 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+25502 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+25504 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+25506 INFO: Including run-time hook 'pyi_rth_cryptography_openssl.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\_pyinstaller_hooks_contrib\\rthooks'
+25506 INFO: Including run-time hook 'pyi_rth_pyside6.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+25507 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+25508 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\PyInstaller\\hooks'
+25521 INFO: Creating base_library.zip...
+25540 INFO: Looking for dynamic libraries
+26444 INFO: Extra DLL search directories (AddDllDirectory): ['Z:\\Collagrafy\\.venv\\Lib\\site-packages\\shiboken6', 'Z:\\Collagrafy\\.venv\\lib\\site-packages\\numpy.libs', 'Z:\\Collagrafy\\.venv\\lib\\site-packages', 'Z:\\Collagrafy\\.venv\\Lib\\site-packages\\cv2\\../../x64/vc17/bin']
+26444 INFO: Extra DLL search directories (PATH): ['Z:\\Collagrafy\\.venv\\Lib\\site-packages\\cv2\\../../x64/vc17/bin', 'Z:\\Collagrafy\\.venv\\Lib\\site-packages\\PySide6']
+28262 INFO: Warnings written to Z:\Collagrafy\build\collagrafy\warn-collagrafy.txt
+28336 INFO: Graph cross-reference written to Z:\Collagrafy\build\collagrafy\xref-collagrafy.html
+28367 INFO: checking PYZ
+28367 INFO: Building PYZ because PYZ-00.toc is non existent
+28367 INFO: Building PYZ (ZlibArchive) Z:\Collagrafy\build\collagrafy\PYZ-00.pyz
+28758 INFO: Building PYZ (ZlibArchive) Z:\Collagrafy\build\collagrafy\PYZ-00.pyz completed successfully.
+28771 INFO: checking PKG
+28771 INFO: Building PKG because PKG-00.toc is non existent
+28771 INFO: Building PKG (CArchive) Collagrafy.pkg
+28783 INFO: Building PKG (CArchive) Collagrafy.pkg completed successfully.
+28784 INFO: Bootloader Z:\Collagrafy\.venv\lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+28784 INFO: checking EXE
+28784 INFO: Building EXE because EXE-00.toc is non existent
+28784 INFO: Building EXE from EXE-00.toc
+28784 INFO: Copying bootloader EXE to Z:\Collagrafy\build\collagrafy\Collagrafy.exe
+28787 INFO: Copying icon to EXE
+28790 INFO: Copying version information to EXE
+28794 INFO: Copying 0 resources to EXE
+28794 INFO: Embedding manifest in EXE
+28796 INFO: Appending PKG archive to EXE
+28798 INFO: Fixing EXE headers
+28887 INFO: Building EXE from EXE-00.toc completed successfully.
+28891 INFO: checking COLLECT
+28891 INFO: Building COLLECT because COLLECT-00.toc is non existent
+28891 INFO: Building COLLECT COLLECT-00.toc
+29319 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+29325 INFO: Build complete! The results are available in: Z:\Collagrafy\dist
+Inno Setup 6 Command-Line Compiler
+Copyright (C) 1997-2026 Jordan Russell. All rights reserved.
+Portions Copyright (C) 2000-2026 Martijn Laan. All rights reserved.
+Portions Copyright (C) 2001-2004 Alex Yackimoff. All rights reserved.
+https://www.innosetup.com
+
+Compiler engine version: Inno Setup 6.7.3
+Non-commercial use only
+
+Preprocessing
+   Reading file: C:\Users\robby\AppData\Local\Programs\Inno Setup 6\ISPPBuiltins.iss
+Parsing [Setup] section, line 9
+Parsing [Setup] section, line 10
+Parsing [Setup] section, line 11
+Parsing [Setup] section, line 12
+Parsing [Setup] section, line 13
+Parsing [Setup] section, line 14
+Parsing [Setup] section, line 15
+Parsing [Setup] section, line 16
+Parsing [Setup] section, line 17
+Parsing [Setup] section, line 18
+Parsing [Setup] section, line 19
+Parsing [Setup] section, line 20
+Parsing [Setup] section, line 21
+Parsing [Setup] section, line 22
+Parsing [Setup] section, line 23
+Parsing [Setup] section, line 24
+Parsing [Setup] section, line 25
+Parsing [Setup] section, line 26
+Parsing [Setup] section, line 27
+Parsing [Setup] section, line 28
+Parsing [Setup] section, line 29
+Parsing [Setup] section, line 30
+Reading file (WizardImageFile)
+Reading file (WizardSmallImageFile)
+Preparing Setup program executable
+   Verification successful
+   Updating icons (Setup.e32)
+   Updating version info (Setup.e32)
+Determining language code pages
+   Reading file: C:\Users\robby\AppData\Local\Programs\Inno Setup 6\Default.isl
+   Messages in script file
+Reading default messages from Default.isl
+Parsing [LangOptions], [Messages], and [CustomMessages] sections
+   Reading file: C:\Users\robby\AppData\Local\Programs\Inno Setup 6\Default.isl
+   Messages in script file
+Reading [Code] section
+Parsing [Tasks] section, line 33
+Parsing [Tasks] section, line 34
+Parsing [Icons] section, line 40
+Parsing [Icons] section, line 41
+Parsing [Icons] section, line 42
+Parsing [Registry] section, line 46
+Parsing [Registry] section, line 47
+Parsing [Registry] section, line 48
+Parsing [Registry] section, line 49
+Parsing [Registry] section, line 50
+Parsing [Registry] section, line 51
+Parsing [Run] section, line 54
+Parsing [Files] section, line 37
+Compiling [Code] section
+Creating setup files
+   Verification successful
+   Updating icons (Setup.exe)
+   Compressing: Z:\Collagrafy\dist\Collagrafy\Collagrafy.exe
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\base_library.zip
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\libcrypto-1_1.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\libde265-0-da04b6b2448c39c0b7f218769dedb2f1.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\libffi-7.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\libgcc_s_seh-1-60817ff87b1fa8e35c12cd1a333734a3.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\libheif-18c57b017b404cb1ef96dee8a6eef027.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\libssl-1_1.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\libstdc++-6-e4d43a335d57132a6ec3004cece76b4f.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\libwinpthread-1-71c5c74678606753e0a2f79ceb8c68f9.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\libx265-217-276e7d75772a32bd086b54d54e01fd11.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\pyexpat.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\python3.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\python310.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\select.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\unicodedata.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\VCRUNTIME140.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\VCRUNTIME140_1.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\_asyncio.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\_bz2.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\_cffi_backend.cp310-win_amd64.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\_ctypes.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\_decimal.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\_elementtree.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\_hashlib.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\_lzma.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\_multiprocessing.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\_overlapped.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\_pillow_heif.cp310-win_amd64.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\_queue.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\_socket.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\_ssl.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\charset_normalizer\cd.cp310-win_amd64.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\charset_normalizer\md.cp310-win_amd64.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\collagrafy.ico
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\collagrafy.png
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\fonts\Pacifico-OFL.txt
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\fonts\Pacifico-Regular.ttf
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\samples\01 Smiling woman in red.jpg
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\samples\02 Forest path.jpg
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\samples\03 Green valley.jpg
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\samples\04 Poppies.jpg
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\samples\05 Mountain lake.jpg
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\samples\06 Smiling man.jpg
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\samples\07 Valley at sunset.jpg
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\samples\08 Beach sunrise.jpg
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\samples\09 Friends at sunset.jpg
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\samples\10 Tabby cat.jpg
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\samples\11 Starry mountains.jpg
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\samples\12 Beagle.jpg
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\samples\13 Portrait by the lake.jpg
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\samples\14 Woman in denim.jpg
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\samples\CREDITS.txt
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\tutorial\01_welcome.jpg
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\tutorial\02_add.jpg
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\tutorial\03_edit.jpg
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\tutorial\04_arrange.jpg
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\tutorial\05_export.jpg
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\tutorial\06_prints.jpg
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\collagrafy\assets\tutorial\07_done.jpg
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cryptography\hazmat\bindings\_rust.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cryptography-51.0.1.dist-info\INSTALLER
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cryptography-51.0.1.dist-info\METADATA
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cryptography-51.0.1.dist-info\RECORD
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cryptography-51.0.1.dist-info\REQUESTED
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cryptography-51.0.1.dist-info\WHEEL
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cryptography-51.0.1.dist-info\licenses\LICENSE
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cryptography-51.0.1.dist-info\licenses\LICENSE.APACHE
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cryptography-51.0.1.dist-info\licenses\LICENSE.BSD
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cryptography-51.0.1.dist-info\sboms\cryptography-rust.cyclonedx.json
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cryptography-51.0.1.dist-info\sboms\sbom.json
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\config-3.py
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\config.py
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\cv2.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\load_config_py3.py
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\opencv_videoio_ffmpeg4140_64.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\version.py
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\__init__.py
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\data\haarcascade_eye.xml
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\data\haarcascade_eye_tree_eyeglasses.xml
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\data\haarcascade_frontalcatface.xml
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\data\haarcascade_frontalcatface_extended.xml
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\data\haarcascade_frontalface_alt.xml
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\data\haarcascade_frontalface_alt2.xml
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\data\haarcascade_frontalface_alt_tree.xml
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\data\haarcascade_frontalface_default.xml
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\data\haarcascade_fullbody.xml
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\data\haarcascade_lefteye_2splits.xml
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\data\haarcascade_license_plate_rus_16stages.xml
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\data\haarcascade_lowerbody.xml
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\data\haarcascade_profileface.xml
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\data\haarcascade_righteye_2splits.xml
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\data\haarcascade_russian_plate_number.xml
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\data\haarcascade_smile.xml
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\data\haarcascade_upperbody.xml
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\data\__init__.py
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\gapi\__init__.py
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\mat_wrapper\__init__.py
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\misc\version.py
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\misc\__init__.py
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\typing\__init__.py
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\cv2\utils\__init__.py
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\numpy\fft\_pocketfft_umath.cp310-win_amd64.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\numpy\linalg\_umath_linalg.cp310-win_amd64.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\numpy\random\bit_generator.cp310-win_amd64.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\numpy\random\mtrand.cp310-win_amd64.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\numpy\random\_bounded_integers.cp310-win_amd64.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\numpy\random\_common.cp310-win_amd64.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\numpy\random\_generator.cp310-win_amd64.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\numpy\random\_mt19937.cp310-win_amd64.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\numpy\random\_pcg64.cp310-win_amd64.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\numpy\random\_philox.cp310-win_amd64.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\numpy\random\_sfc64.cp310-win_amd64.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\numpy\_core\_multiarray_tests.cp310-win_amd64.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\numpy\_core\_multiarray_umath.cp310-win_amd64.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\numpy-2.2.6.dist-info\DELVEWHEEL
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\numpy-2.2.6.dist-info\entry_points.txt
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\numpy-2.2.6.dist-info\INSTALLER
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\numpy-2.2.6.dist-info\LICENSE.txt
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\numpy-2.2.6.dist-info\METADATA
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\numpy-2.2.6.dist-info\RECORD
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\numpy-2.2.6.dist-info\REQUESTED
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\numpy-2.2.6.dist-info\WHEEL
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\numpy.libs\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\numpy.libs\msvcp140-263139962577ecda4cd9469ca360a746.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PIL\_avif.cp310-win_amd64.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PIL\_imaging.cp310-win_amd64.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PIL\_imagingcms.cp310-win_amd64.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PIL\_imagingft.cp310-win_amd64.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PIL\_imagingmath.cp310-win_amd64.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PIL\_imagingtk.cp310-win_amd64.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PIL\_webp.cp310-win_amd64.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\MSVCP140.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\MSVCP140_1.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\MSVCP140_2.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\opengl32sw.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\pyside6.abi3.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\Qt6Core.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\Qt6Gui.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\Qt6Network.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\Qt6Svg.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\Qt6Widgets.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\QtCore.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\QtGui.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\QtWidgets.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\VCRUNTIME140.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\VCRUNTIME140_1.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\plugins\generic\qtuiotouchplugin.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\plugins\iconengines\qsvgicon.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\plugins\imageformats\qgif.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\plugins\imageformats\qicns.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\plugins\imageformats\qico.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\plugins\imageformats\qjpeg.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\plugins\imageformats\qsvg.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\plugins\imageformats\qtga.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\plugins\imageformats\qtiff.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\plugins\imageformats\qwbmp.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\plugins\imageformats\qwebp.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\plugins\platforms\qdirect2d.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\plugins\platforms\qminimal.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\plugins\platforms\qoffscreen.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\plugins\platforms\qwindows.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\plugins\styles\qmodernwindowsstyle.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_ar.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_bg.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_ca.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_cs.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_da.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_de.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_en.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_es.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_fa.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_fi.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_fr.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_gd.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_he.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_hr.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_hu.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_it.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_ja.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_ka.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_kk.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_ko.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_lg.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_lv.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_nl.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_nn.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_pl.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_pt_BR.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_ru.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_sk.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_sv.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_tr.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_uk.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_zh_CN.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qtbase_zh_TW.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_ar.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_bg.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_ca.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_cs.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_da.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_de.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_en.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_es.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_fa.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_fi.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_fr.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_gd.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_gl.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_he.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_ar.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_bg.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_ca.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_cs.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_da.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_de.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_en.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_es.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_fr.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_gl.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_hr.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_hu.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_it.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_ja.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_ka.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_kk.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_ko.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_nl.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_nn.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_pl.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_pt_BR.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_ru.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_sk.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_sl.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_sv.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_tr.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_uk.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_zh_CN.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_help_zh_TW.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_hr.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_hu.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_it.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_ja.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_ka.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_kk.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_ko.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_lg.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_lt.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_lv.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_nl.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_nn.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_pl.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_pt_BR.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_pt_PT.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_ru.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_sk.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_sl.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_sv.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_tr.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_uk.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_zh_CN.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\PySide6\translations\qt_zh_TW.qm
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\shiboken6\MSVCP140.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\shiboken6\Shiboken.pyd
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\shiboken6\shiboken6.abi3.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\shiboken6\VCRUNTIME140.dll
+   Compressing: Z:\Collagrafy\dist\Collagrafy\_internal\shiboken6\VCRUNTIME140_1.dll
+   Compressing Setup program executable
+   Updating version info (Setup.exe)
+   Updating manifest (Setup.exe)
+
+Warning: The [Setup] section directive "PrivilegesRequired" is set to "admin" but per-user areas (HKCU) are used by the script. Regardless of the version of Windows, if the installation is running in administrative install mode then you should be careful about making any per-user area changes: such changes may not achieve what you are intending. See the "UsedUserAreasWarning" topic in help file for more information.
+
+Successful compile (44.688 sec). Resulting Setup program filename is:
+Z:\Collagrafy\installer\Collagrafy-Setup-1.3.1.exe
+
+Done: installer\Collagrafy-Setup-1.3.1.exe
