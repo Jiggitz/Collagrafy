@@ -5,7 +5,7 @@ Pick a heart, a circle, a star or a classic mosaic, fine-tune every photo, and e
 
 **[Download the free demo](https://collagrafy.com/download)** · [Website](https://collagrafy.com) · [Buy Premium](https://collagrafy.com/buy) · [Support](https://collagrafy.com/support)
 
-> ❄ **Winter sale:** 25% off Premium with code **Winter25** ($6.99 → $5.24), until January 15.
+> ❄ **Winter sale:** 50% off Premium with code **Winter50** ($19.99 → $9.99), until January 15.
 > The code is filled in for you at [collagrafy.com/buy](https://collagrafy.com/buy).
 
 ## Features
@@ -25,7 +25,7 @@ Pick a heart, a circle, a star or a classic mosaic, fine-tune every photo, and e
 
 ## Demo and Premium
 
-| | Demo (free) | Premium ($6.99 one-time) |
+| | Demo (free) | Premium ($19.99 one-time) |
 |---|---|---|
 | Photos per collage | 15 | 100 |
 | Shapes and layouts | Mosaic and grid, square shapes (try everything in the preview) | Every shape and layout |
