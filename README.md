@@ -1,36 +1,62 @@
 # Collagrafy
 
-Photo collage maker for Windows. Up to 100 photos, any shape, full-resolution export.
+**Turn up to 100 photos into one big, print-ready collage.** Collagrafy is a photo collage maker for Windows 10 and 11.
+Pick a heart, a circle, a star or a classic mosaic, fine-tune every photo, and export at full resolution.
 
-* Run from source: `pip install -r requirements.txt` then `python run_collagrafy.py`
-* Build the installer: run `build.bat` (needs Python 3.10+ and Inno Setup 6).
-  Output: `installer\Collagrafy-Setup-1.3.1.exe`. Uninstall from Windows Settings > Apps.
+**[Download the free demo](https://collagrafy.com/download)** · [Website](https://collagrafy.com) · [Buy Premium](https://collagrafy.com/buy) · [Support](https://collagrafy.com/support)
 
-Everything runs offline; photos are never uploaded or filtered.
+> ❄ **Winter sale:** 25% off Premium with code **Winter25** ($6.99 → $5.24), until January 15.
+> The code is filled in for you at [collagrafy.com/buy](https://collagrafy.com/buy).
 
-Photo lab prints (v1.2.2): Export > Output size > Photo lab print makes a file at the exact size labs
-expect (wallet, 4×4, 4×6, 5×5, 5×7, 8×8, 8×10, 8×12, 11×14, 12×12, 12×18, 16×20, 16×24, 20×30, 24×36 in,
-300 DPI). Rectangle collages re-flow to the print's proportions; other shapes are centered on it.
+## Features
 
-Photo Printing (v1.3.1): the "Photo Printing" button on the Arrange step turns every photo into its own
-print (4×6 in, the standard US photo print, by default). Each photo can be cropped to fill or fitted whole
-with a border; drag to reframe, wheel to zoom. DPI and file type sit under "Advanced" (default 300 DPI).
-Demo: 15 photos, 2,000 px, watermark.
+- **Up to 100 photos** in one collage: a whole trip, a year, or a lifetime of memories.
+- **Fun shapes:** hearts, circles, stars, triangles and more, with photos packed neatly inside or scattered scrapbook-style.
+- **Smart cropping:** faces and people stay in frame. Each press of Smart crop steps closer (framed, close-up, whole person).
+- **Live preview:** try layouts and shapes and see the result instantly. Drag photos to swap them.
+- **Edit every photo:** crop, zoom, scale, make photos Big or Huge, or put one in the middle of the collage.
+- **Print it big:** export full-resolution JPG, PNG, TIFF or PDF, with options for paper printing (Letter, Legal, Tabloid, A4, A3)
+  and photo-lab sizes (wallet up to 24×36 in).
+- **Giant posters** split across many sheets or photo prints, with a live view of how it will be split.
+- **Photo Printing:** turn every photo into its own print (4×6 by default), cropped to fill or fitted with a border.
+- **Export and print** straight from the app.
+- **Built-in tutorial** (☰ menu > Tutorial) and sample photos to play with.
+- **Automatic updates:** Collagrafy checks for a new version when it starts and asks before installing it.
 
-Tutorial and welcome (v1.3.1): ☰ menu > Tutorial. A welcome popup shows on the first launch after each
-install or update (the installer writes HKCU\Software\Collagrafy\InstallStamp). Sample photos in
-collagrafy/assets/samples are from Unsplash (Unsplash License, see CREDITS.txt there);
-`tools/make_tutorial_shots.py` regenerates the tutorial pictures.
+## Demo and Premium
 
-## Demo / Premium (v1.2)
+| | Demo (free) | Premium ($6.99 one-time) |
+|---|---|---|
+| Photos per collage | 15 | 100 |
+| Shapes and layouts | Mosaic and grid, square shapes (try everything in the preview) | Every shape and layout |
+| Export | JPG and PNG up to 2,000 px, with a watermark | Full resolution, no watermark, TIFF and PDF too |
+| Giant posters | – | ✓ |
 
-* Demo: 15 photos, exports up to 2,000 px with a watermark, JPG/PNG only. Rectangle/Square shapes, Mosaic (rows) and Uniform grid layouts. Premium: everything, no watermark.
-* Premium unlock codes (`CGF…`, and older `CMK…` codes from the Colmake name) are Ed25519-signed with the owner's private key
-  in `keys\private_key.pem` (created automatically by `build.bat` the first time). The app ships only
-  the public key (`collagrafy\public_key.py`). **Back up `keys\` privately. If it is lost, existing codes
-  still work but you can't make new ones; if it leaks, anyone can make codes.**
-* Make codes: double-click `KeyMaker.bat` (or `python tools\keymaker.py premium buyer@email.com`).
-* Store placeholder: `https://collagrafy.com/buy`. When the shop is live, have its "order paid"
-  webhook call `make_premium_code(email)` (see `tools/store_webhook_example.py`) and email the code.
+No subscription. One purchase covers one PC, and you can move it to a new PC anytime
+(Unlock Premium > **Remove license from this PC** on the old one, then paste your key on the new one).
 
-Watermark font: Pacifico by The Pacifico Project Authors, SIL Open Font License 1.1 (collagrafy/assets/fonts/Pacifico-OFL.txt).
+**Unlocking:** your license key (it starts with `UNLOCK-`) is shown on the thank-you page after you pay and in your
+receipt email under **Access purchase**. In Collagrafy, click **Unlock Premium** and paste it. The invoice number is not the key.
+
+## Install
+
+1. Download `Collagrafy-Setup.exe` from the [latest release](https://github.com/Jiggitz/Collagrafy/releases/latest)
+   or [collagrafy.com/download](https://collagrafy.com/download).
+2. Run it. Windows may say the publisher is unknown, which is normal for small independent apps:
+   click **More info**, then **Run anyway**.
+3. To uninstall, use Windows Settings > Apps.
+
+## Privacy
+
+Your photos never leave your PC. Collagrafy works offline and never uploads or filters your pictures.
+It only goes online to check for updates and to activate or check your Premium license.
+See the [privacy policy](https://collagrafy.com/privacy).
+
+## Help
+
+Email [support@collagrafy.com](mailto:support@collagrafy.com) or visit [collagrafy.com/support](https://collagrafy.com/support).
+
+---
+
+Sample photos are from [Unsplash](https://unsplash.com) (Unsplash License).
+The watermark font is Pacifico by The Pacifico Project Authors, SIL Open Font License 1.1.
