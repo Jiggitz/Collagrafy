@@ -42,14 +42,15 @@ receipt email under **Access purchase**. In Collagrafy, click **Unlock Premium**
 
 1. Download `Collagrafy-Setup.exe` from the [latest release](https://github.com/Jiggitz/Collagrafy/releases/latest)
    or [collagrafy.com/download](https://collagrafy.com/download).
-2. Run it. Windows may say the publisher is unknown, which is normal for small independent apps:
-   click **More info**, then **Run anyway**.
+2. Run it. Windows can warn about any new app until enough people have installed it. The installer is digitally signed:
+   click **More info**, check that the publisher is **Robert Jarm**, then click **Run anyway**.
 3. To uninstall, use Windows Settings > Apps.
 
 ## Privacy
 
-Your photos never leave your PC. Collagrafy works offline and never uploads or filters your pictures.
-It only goes online to check for updates and to activate or check your Premium license.
+Your photos never leave your PC. Collagrafy never uploads or filters your pictures.
+It goes online for small things like checking for updates and your Premium license, and the free Demo needs a connection
+to export or print. Premium works offline once it's unlocked.
 See the [privacy policy](https://collagrafy.com/privacy).
 
 ## Help
