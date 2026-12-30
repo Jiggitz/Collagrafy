@@ -8,6 +8,8 @@ Pick a heart, a circle, a star or a classic mosaic, fine-tune every photo, and e
 > ❄ **Winter sale:** 50% off Premium with code **Winter50** ($19.99 → $9.99), until January 15.
 > The code is filled in for you at [collagrafy.com/buy](https://collagrafy.com/buy).
 
+![A heart-shaped photo collage in Collagrafy](media/screenshot-arrange.png)
+
 ## Features
 
 - **Up to 100 photos** in one collage: a whole trip, a year, or a lifetime of memories.
